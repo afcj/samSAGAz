@@ -82,26 +82,19 @@ def load_excel_engine():
     logger.info(f"Master Data loaded successfully: {len(master_data)} factions.")
     if master_data:
         logger.info(f"Factions available: {list(master_data.keys())}")
-                
-    logger.info(f"Master Data loaded successfully: {len(master_data)} factions.")
-    if master_data:
-        logger.info(f"Factions available: {list(master_data.keys())}
-                print(f"Error loading {filename}: {e}")
-                
-    print(f"Master Data loaded successfully: {len(master_data)} factions.")
 
-@appif not master_data:
-        logger.warning("WARNING: master_data is empty when /api/factions was called")
-        return jsonify([])
-    factions_list = list(master_data.keys())
-    logger.debug(f"Returning {len(factions_list)} factions: {factions_list}")
-    return jsonify(factions_list
+@app.route('/')
 def index():
     return send_from_directory(app.static_folder, 'index.html')
 
 @app.route('/api/factions')
 def get_factions():
-    return jsonify(list(master_data.keys()))
+    if not master_data:
+        logger.warning("WARNING: master_data is empty when /api/factions was called")
+        return jsonify([])
+    factions_list = list(master_data.keys())
+    logger.debug(f"Returning {len(factions_list)} factions: {factions_list}")
+    return jsonify(factions_list)
 
 @app.route('/api/faction/<name>')
 def get_faction_details(name):
@@ -164,6 +157,17 @@ def calculate():
                     "agg": agg_val,
                     "cost": round(points, 3),
                     "dice": round(unit_dice, 2),
+                    "rules": stat.get('rules', '')
+                }
+            
+    return jsonify({
+        "results": {
+            "puntos totales": float(round(total_points, 3)),
+            "dados saga": int(round(total_dice)),
+            "unit_results": unit_results
+        }
+    })
+
 @app.route('/api/debug')
 def debug():
     """Debug endpoint to check server state"""
@@ -174,17 +178,6 @@ def debug():
         "data_dir_exists": os.path.exists(os.path.join(basedir, 'data')),
         "factions_dir_exists": os.path.exists(os.path.join(basedir, 'data', 'factions')),
         "common_json_exists": os.path.exists(os.path.join(basedir, 'data', 'common.json'))
-    })
-
-                    "rules": stat.get('rules', '')
-                }
-            
-    return jsonify({
-        "results": {
-            "puntos totales": float(round(total_points, 3)),
-            "dados saga": int(round(total_dice)),
-            "unit_results": unit_results
-        }
     })
 
 if __name__ == '__main__':
