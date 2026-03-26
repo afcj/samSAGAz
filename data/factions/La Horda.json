@@ -1,0 +1,517 @@
+{
+  "warbands": [
+    "NA",
+    "Rufianes",
+    "Isla_de_Morrow"
+  ],
+  "unit_stats": {
+    "Señor_": {
+      "armor": "5 (5)",
+      "agg": "8 (4)",
+      "cost": 0.0,
+      "dice": 1.0,
+      "rules": "Guardaespaldas, Determinación, Presencia,Orgullo, Resistencia (1), Estamos a sus Órdenes "
+    },
+    "SeñorArma Pesada": {
+      "armor": "4 (5)",
+      "agg": "8 (4)",
+      "cost": 0.0,
+      "dice": 1.0,
+      "rules": "Guardaespaldas, Determinación, Presencia,Orgullo, Resistencia (1), Estamos a sus Órdenes "
+    },
+    "SeñorMontura: Animal": {
+      "armor": "5 (4)",
+      "agg": "8 (4)",
+      "cost": 0.0,
+      "dice": 1.0,
+      "rules": "Guardaespaldas, Determinación, Presencia,Orgullo, Resistencia (1), Estamos a sus Órdenes "
+    },
+    "SeñorMontura: Bestia": {
+      "armor": "5 (5)",
+      "agg": "10 (4)",
+      "cost": 0.0,
+      "dice": 1.0,
+      "rules": "Determinación, Imponente, Presencia, Orgullo, Resistencia (2) "
+    },
+    "Campeón_": {
+      "armor": "5 (5)",
+      "agg": "6 (2)",
+      "cost": 0.5,
+      "dice": 0.0,
+      "rules": "Determinación, Presencia, Orgullo, Resistencia (1)"
+    },
+    "CampeónArma Pesada": {
+      "armor": "4 (5)",
+      "agg": "6 (2)",
+      "cost": 0.5,
+      "dice": 0.0,
+      "rules": "Determinación, Presencia, Orgullo, Resistencia (1)"
+    },
+    "CampeónMontura: Animal": {
+      "armor": "5 (4)",
+      "agg": "6 (2)",
+      "cost": 0.5,
+      "dice": 0.0,
+      "rules": "Determinación, Presencia, Orgullo, Resistencia (1)"
+    },
+    "Carro_de_GuerraJabalinas": {
+      "armor": "5 (5)",
+      "agg": "4 (2)",
+      "cost": 1.0,
+      "dice": 1.0,
+      "rules": "Carga devastad o a, Jabalinas, Montura: Animal, Presencia, Resistencia (1) "
+    },
+    "Hechicero_": {
+      "armor": "5 (5)",
+      "agg": "4 (2)",
+      "cost": 1.0,
+      "dice": 0.0,
+      "rules": "Guardaespaldas, Determinación, Magia, Presencia, Resistencia (1) , Desarmado "
+    },
+    "HechiceroMontura: Animal": {
+      "armor": "5 (4)",
+      "agg": "4 (2)",
+      "cost": 1.0,
+      "dice": 0.0,
+      "rules": "Guardaespaldas, Determinación, Magia, Presencia, Resistencia (1) , Desarmado "
+    },
+    "MonstruoBehemoth": {
+      "armor": "4 (4)",
+      "agg": "14 (0)",
+      "cost": 1.0,
+      "dice": 1.0,
+      "rules": "Imponente, Presencia, Primitivo, Resistencia (2) "
+    },
+    "MonstruoTitán": {
+      "armor": "5 (5)",
+      "agg": "12 (0)",
+      "cost": 1.0,
+      "dice": 1.0,
+      "rules": "Imponente, Presencia, Primitivo, Resistencia (2), Lento "
+    },
+    "MonstruoAzote": {
+      "armor": "4 (4)",
+      "agg": "10 (4)",
+      "cost": 1.0,
+      "dice": 1.0,
+      "rules": "Aliento, Imponente, Presencia, Primitivo, Resistencia (2) "
+    },
+    "MonstruoMonstruo de Guerra": {
+      "armor": "6 (5)",
+      "agg": "16 (4)",
+      "cost": 3.0,
+      "dice": 2.0,
+      "rules": "Plataforma de Fuego, Imponente, Primitivo, Resistencia (3),Presencia terrorífica "
+    },
+    "CriaturasBípedas": {
+      "armor": "4 (4)",
+      "agg": "5 (1)",
+      "cost": 0.5,
+      "dice": 1.0,
+      "rules": "Imponente, Presencia, Resistencia (1) "
+    },
+    "CriaturasCuadrúpedas": {
+      "armor": "4 (3)",
+      "agg": "5 (1)",
+      "cost": 0.5,
+      "dice": 1.0,
+      "rules": "Imponente, Presencia, Resistencia (1), Veloz"
+    },
+    "Guardias_": {
+      "armor": "5 (5)",
+      "agg": "2 (1)",
+      "cost": 0.25,
+      "dice": 1.0,
+      "rules": "_"
+    },
+    "GuardiasArma Pesada": {
+      "armor": "4 (5)",
+      "agg": "2 (1)",
+      "cost": 0.25,
+      "dice": 1.0,
+      "rules": "_"
+    },
+    "GuardiasMontura: Animal": {
+      "armor": "5 (4)",
+      "agg": "2 (1)",
+      "cost": 0.25,
+      "dice": 1.0,
+      "rules": "_"
+    },
+    "GuardiasBerserkers": {
+      "armor": "3 (3)",
+      "agg": "4 (0)",
+      "cost": 0.25,
+      "dice": 0.0,
+      "rules": "Destinados a Morir, Determinación"
+    },
+    "Guerreros_": {
+      "armor": "4 (4)",
+      "agg": "1 (1/2)",
+      "cost": 0.125,
+      "dice": 1.0,
+      "rules": "_"
+    },
+    "GuerrerosArma Pesada": {
+      "armor": "3 (4)",
+      "agg": "1 (1/2)",
+      "cost": 0.125,
+      "dice": 1.0,
+      "rules": "_"
+    },
+    "GuerrerosMontura: Animal": {
+      "armor": "4 (3)",
+      "agg": "1 (1/2)",
+      "cost": 0.125,
+      "dice": 1.0,
+      "rules": "_"
+    },
+    "GuerrerosMontura: Animal, Arco compuesto": {
+      "armor": "3 (3)",
+      "agg": "1 (1/2)",
+      "cost": 0.125,
+      "dice": 1.0,
+      "rules": "_"
+    },
+    "LevasArco": {
+      "armor": "3 (3)",
+      "agg": "1/3 (1/2)",
+      "cost": 0.0833333333,
+      "dice": 1.0,
+      "rules": "_"
+    },
+    "Máquina_de_GuerraEstática": {
+      "armor": "3 (4)",
+      "agg": "1 (4≤L o 2>L)",
+      "cost": 0.5,
+      "dice": 0.0,
+      "rules": "Molestas, Disparo Poderoso, Presencia, Resistencia (1), Desarmado "
+    },
+    "Máquina_de_GuerraMóvil": {
+      "armor": "4 (4)",
+      "agg": "2 (4)",
+      "cost": 0.5,
+      "dice": 0.0,
+      "rules": "Armas de Fuego, Presencia, Resistencia (1), Desarmado "
+    },
+    "Legendary_Warbands": {
+      "armor": "-",
+      "agg": "-",
+      "cost": 0,
+      "dice": 0,
+      "rules": ""
+    },
+    "NA": {
+      "armor": "-",
+      "agg": "-",
+      "cost": 0,
+      "dice": 0,
+      "rules": ""
+    },
+    "Rufianes": {
+      "armor": "-",
+      "agg": "-",
+      "cost": 0,
+      "dice": 0,
+      "rules": ""
+    },
+    "Isla_de_Morrow": {
+      "armor": "-",
+      "agg": "-",
+      "cost": 0,
+      "dice": 0,
+      "rules": ""
+    }
+  },
+  "rule_tree": {
+    "NA": {
+      "Señor": [
+        "_",
+        "Arma Pesada",
+        "Montura: Animal",
+        "Montura: Bestia"
+      ],
+      "Campeón": [
+        "_",
+        "Arma Pesada",
+        "Montura: Animal"
+      ],
+      "Carro_de_Guerra": [
+        "Jabalinas"
+      ],
+      "Hechicero": [
+        "_",
+        "Montura: Animal"
+      ],
+      "Monstruo": [
+        "Behemoth",
+        "Titán",
+        "Azote",
+        "Monstruo de Guerra"
+      ],
+      "Criaturas": [
+        "Bípedas",
+        "Cuadrúpedas"
+      ],
+      "Guardias": [
+        "_",
+        "Arma Pesada",
+        "Montura: Animal",
+        "Berserkers"
+      ],
+      "Guerreros": [
+        "_",
+        "Arma Pesada",
+        "Montura: Animal",
+        "Montura: Animal, Arco compuesto"
+      ],
+      "Levas": [
+        "Arco"
+      ],
+      "Máquina_de_Guerra": [
+        "Estática",
+        "Móvil"
+      ],
+      "_": [
+        "_"
+      ]
+    },
+    "Rufianes": {
+      "Señor": [
+        "_",
+        "Arma Pesada",
+        "Montura: Animal",
+        "Montura: Bestia"
+      ],
+      "Campeón": [
+        "_",
+        "Montura: Animal",
+        "Montura: Bestia"
+      ],
+      "Carro_de_Guerra": [
+        "Jabalinas"
+      ],
+      "Hechicero": [
+        "_",
+        "Montura: Animal"
+      ],
+      "Criaturas": [
+        "Bípedas",
+        "Cuadrúpedas"
+      ],
+      "Guardias": [
+        "_",
+        "Arma Pesada",
+        "Montura: Animal"
+      ],
+      "_": [
+        "_"
+      ]
+    },
+    "Isla_de_Morrow": {
+      "Monstruo": [
+        "Behemoth",
+        "Titán",
+        "Azote"
+      ],
+      "_": [
+        "_"
+      ]
+    }
+  },
+  "inputs": [
+    {
+      "row": 4,
+      "unit_cell": "D4",
+      "equip_cell": "F4",
+      "count_cell": "H4",
+      "label": "Unidad 1"
+    },
+    {
+      "row": 5,
+      "unit_cell": "D5",
+      "equip_cell": "F5",
+      "count_cell": "H5",
+      "label": "Unidad 2"
+    },
+    {
+      "row": 6,
+      "unit_cell": "D6",
+      "equip_cell": "F6",
+      "count_cell": "H6",
+      "label": "Unidad 3"
+    },
+    {
+      "row": 7,
+      "unit_cell": "D7",
+      "equip_cell": "F7",
+      "count_cell": "H7",
+      "label": "Unidad 4"
+    },
+    {
+      "row": 8,
+      "unit_cell": "D8",
+      "equip_cell": "F8",
+      "count_cell": "H8",
+      "label": "Unidad 5"
+    },
+    {
+      "row": 9,
+      "unit_cell": "D9",
+      "equip_cell": "F9",
+      "count_cell": "H9",
+      "label": "Unidad 6"
+    },
+    {
+      "row": 10,
+      "unit_cell": "D10",
+      "equip_cell": "F10",
+      "count_cell": "H10",
+      "label": "Unidad 7"
+    },
+    {
+      "row": 11,
+      "unit_cell": "D11",
+      "equip_cell": "F11",
+      "count_cell": "H11",
+      "label": "Unidad 8"
+    },
+    {
+      "row": 12,
+      "unit_cell": "D12",
+      "equip_cell": "F12",
+      "count_cell": "H12",
+      "label": "Unidad 9"
+    },
+    {
+      "row": 13,
+      "unit_cell": "D13",
+      "equip_cell": "F13",
+      "count_cell": "H13",
+      "label": "Unidad 10"
+    },
+    {
+      "row": 14,
+      "unit_cell": "D14",
+      "equip_cell": "F14",
+      "count_cell": "H14",
+      "label": "Unidad 11"
+    },
+    {
+      "row": 15,
+      "unit_cell": "D15",
+      "equip_cell": "F15",
+      "count_cell": "H15",
+      "label": "Unidad 12"
+    },
+    {
+      "row": 16,
+      "unit_cell": "D16",
+      "equip_cell": "F16",
+      "count_cell": "H16",
+      "label": "Unidad 13"
+    },
+    {
+      "row": 17,
+      "unit_cell": "D17",
+      "equip_cell": "F17",
+      "count_cell": "H17",
+      "label": "Unidad 14"
+    },
+    {
+      "row": 18,
+      "unit_cell": "D18",
+      "equip_cell": "F18",
+      "count_cell": "H18",
+      "label": "Unidad 15"
+    },
+    {
+      "row": 19,
+      "unit_cell": "D19",
+      "equip_cell": "F19",
+      "count_cell": "H19",
+      "label": "Unidad 16"
+    },
+    {
+      "row": 20,
+      "unit_cell": "D20",
+      "equip_cell": "F20",
+      "count_cell": "H20",
+      "label": "Unidad 17"
+    },
+    {
+      "row": 21,
+      "unit_cell": "D21",
+      "equip_cell": "F21",
+      "count_cell": "H21",
+      "label": "Unidad 18"
+    },
+    {
+      "row": 22,
+      "unit_cell": "D22",
+      "equip_cell": "F22",
+      "count_cell": "H22",
+      "label": "Unidad 19"
+    },
+    {
+      "row": 23,
+      "unit_cell": "D23",
+      "equip_cell": "F23",
+      "count_cell": "H23",
+      "label": "Unidad 20"
+    },
+    {
+      "row": 24,
+      "unit_cell": "D24",
+      "equip_cell": "F24",
+      "count_cell": "H24",
+      "label": "Unidad 21"
+    },
+    {
+      "row": 25,
+      "unit_cell": "D25",
+      "equip_cell": "F25",
+      "count_cell": "H25",
+      "label": "Unidad 22"
+    },
+    {
+      "row": 26,
+      "unit_cell": "D26",
+      "equip_cell": "F26",
+      "count_cell": "H26",
+      "label": "Unidad 23"
+    },
+    {
+      "row": 27,
+      "unit_cell": "D27",
+      "equip_cell": "F27",
+      "count_cell": "H27",
+      "label": "Unidad 24"
+    },
+    {
+      "row": 28,
+      "unit_cell": "D28",
+      "equip_cell": "F28",
+      "count_cell": "H28",
+      "label": "Unidad 25"
+    },
+    {
+      "row": 29,
+      "unit_cell": "D29",
+      "equip_cell": "F29",
+      "count_cell": "H29",
+      "label": "Unidad 26"
+    },
+    {
+      "row": 30,
+      "unit_cell": "D30",
+      "equip_cell": "F30",
+      "count_cell": "H30",
+      "label": "Unidad 27"
+    }
+  ],
+  "magic_schools": [
+    "Tierra",
+    "Metal"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "magic_schools": {
+    "Luz": [
+      "Cegado",
+      "Quemadura",
+      "Desterrado",
+      "Escudo de Luz",
+      "Lanza de Luz",
+      "Imposición de manos"
+    ],
+    "Tierra": [
+      "Crisálida",
+      "Transformación",
+      "Proeza animal",
+      "Muro de espinas",
+      "Maleza asfixiante",
+      "Despertar frondoso"
+    ],
+    "Metal": [
+      "Hojas cortantes",
+      "Avivar la furia",
+      "Violencia",
+      "Fortalecer",
+      "Corrosión",
+      "Ritos de batalla"
+    ],
+    "Tiempo": [
+      "Decadencia",
+      "Ralentizar el tiempo",
+      "Envejecimiento",
+      "Erosión",
+      "Precognición",
+      "Ráfaga"
+    ],
+    "Muerte": [
+      "Drenar vida",
+      "Sombras",
+      "Ritual",
+      "Erupciones",
+      "Plaga",
+      "Pesadillas"
+    ],
+    "Energía": [
+      "Rayo",
+      "Barrera Elemental",
+      "Aliento",
+      "Transmutación",
+      "Tempestad",
+      "Niebla"
+    ]
+  },
+  "common_units": {
+    "Sacerdote_": {
+      "armor": "4 (4)",
+      "agg": "1",
+      "cost": 1.0,
+      "dice": 1,
+      "rules": "Guardaespaldas, Determinación, Resistencia (1)"
+    },
+    "Sacerdote_Montura: Animal": {
+      "armor": "4 (3)",
+      "agg": "1",
+      "cost": 1.0,
+      "dice": 1,
+      "rules": "Guardaespaldas, Determinación, Resistencia (1)"
+    }
+  }
+}

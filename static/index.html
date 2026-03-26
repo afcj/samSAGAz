@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAGA: Edad de la Magia - Army Builder</title>
+    <link rel="stylesheet" href="/static/style.css?v=182">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blur"></div>
+    
+    <header>
+        <div class="container">
+            <h1>SAGA <span>Edad de la Magia</span></h1>
+            <div class="faction-selector-group">
+                <div class="selector-item">
+                    <label for="faction-select">Facción:</label>
+                    <select id="faction-select">
+                        <option value="" disabled selected>Selecciona una Facción...</option>
+                    </select>
+                </div>
+                <div id="warband-selector-container" class="selector-item hidden">
+                    <label for="warband-select">Banda Legendaria:</label>
+                    <select id="warband-select">
+                        <option value="NA">NA</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div id="welcome-message" class="card welcome-card">
+            <h2>Bienvenido, Comandante</h2>
+            <p>Selecciona una facción para comenzar a reclutar tus huestes. El destino de los Reinos está en tus manos.</p>
+        </div>
+
+        <div id="army-builder" class="hidden">
+            <p id="pending-selection-info" class="pending-info hidden">
+                ⚠️ Selecciona una <strong>Banda Legendaria</strong> para comenzar a añadir unidades.
+            </p>
+            <div class="units-grid" id="units-container">
+                <!-- Units will be injected here -->
+            </div>
+            <div class="builder-actions">
+                <button id="add-unit-button" class="btn-secondary hidden">
+                    <span>+</span> Añadir Nueva Unidad
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <div id="kpi-panel" class="kpi-panel hidden">
+        <div class="kpi-card">
+            <span class="label">Puntos Totales</span>
+            <span class="value" id="total-points">0</span>
+        </div>
+        <div class="kpi-card">
+            <span class="label">Dados SAGA</span>
+            <span class="value" id="saga-dice">0</span>
+        </div>
+        <div class="kpi-card">
+            <span class="label">Reserva de Magia</span>
+            <span class="value" id="magic-pool">0</span>
+        </div>
+        <button id="export-button" class="btn-primary">Exportar Lista</button>
+    </div>
+
+    <div id="export-modal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="btn-close">&times;</button>
+            <h2 id="export-faction-name">Lista de Banda</h2>
+            <div id="export-list">
+                <!-- Export items will be injected here -->
+            </div>
+            <div class="export-total">
+                <p>Puntos Totales: <span id="export-total-points">0</span></p>
+                <p>Dados SAGA: <span id="export-total-dice">0</span></p>
+            </div>
+            <div style="margin-top: 2rem; display: flex; gap: 1rem;">
+                <button id="btn-print" class="btn-primary">Imprimir / Guardar PDF</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Confirm Modal -->
+    <div id="confirm-modal" class="modal-overlay">
+        <div class="modal-content confirm-modal-content">
+            <p class="confirm-icon">⚠️</p>
+            <h3>¿Estás seguro?</h3>
+            <p id="confirm-message">Si cambias la selección se borrarán todas las unidades.</p>
+            <div class="confirm-actions">
+                <button id="confirm-cancel" class="btn-secondary-sm">Cancelar</button>
+                <button id="confirm-ok" class="btn-danger">Continuar y borrar lista</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="warlord-modal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="btn-close">&times;</button>
+            <h2>Seleccionar Señor de la Guerra</h2>
+            <div id="warlord-options">
+                <!-- Warlord options will be injected here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notifications Container -->
+    <div id="toast-container"></div>
+
+    <script src="/static/app.js?v=182"></script>
+</body>
+</html>
