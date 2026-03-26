@@ -151,4 +151,4 @@ def calculate():
 
 if __name__ == '__main__':
     load_excel_engine()
-    app.run(debug=True, port=5000)
+    app.run(host='0.0.0.0', port=int(os.environ.get('PORT', 5000)))
