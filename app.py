@@ -11,28 +11,41 @@ CORS(app)
 
 import logging
 logging.basicConfig(level=logging.DEBUG)
+logger = logging.getLogger(__name__)
 
 # Global variable to store current mapping
-master_data = None
+master_data = {}
 
 def load_excel_engine():
     global master_data
     master_data = {}
     
+    logger.info(f"Starting load_excel_engine()")
+    logger.info(f"basedir = {basedir}")
+    
     common_path = os.path.join(basedir, 'data', 'common.json')
+    logger.info(f"Looking for common.json at: {common_path}")
     if not os.path.exists(common_path):
-        print("ERROR: data/common.json not found!")
+        logger.error(f"ERROR: data/common.json not found at {common_path}")
         return
-        
+    
+    logger.info(f"✓ Found common.json")
     with open(common_path, 'r', encoding='utf-8') as f:
         common = json.load(f)
-        
-    magic_schools = common.get("magic_schools", {})
-    common_units = common.get("common_units", {})
+    logger.info(f"Looking for factions directory at: {factions_dir}")
+    if not os.path.exists(factions_dir):
+        logger.error(f"ERROR: data/factions directory not found at {factions_dir}")
+        return
+    
+    logger.info(f"✓ Found factions directory")ts = common.get("common_units", {})
+    logger.info(f"Loaded {len(common_units)} common units")
     
     factions_dir = os.path.join(basedir, 'data', 'factions')
     if not os.path.exists(factions_dir):
-        print("ERROR: data/factions directory not found!")
+     action_files = [f for f in os.listdir(factions_dir) if f.endswith('.json')]
+    logger.info(f"Found {len(faction_files)} faction JSON files: {faction_files}")
+    
+    for filename in faction_filesy not found!")
         return
         
     for filename in os.listdir(factions_dir):
@@ -58,18 +71,26 @@ def load_excel_engine():
                 # Reconstruct explicit spells array from magic_schools definition
                 if "magic_schools" in faction_data:
                     spells = []
+                logger.info(f"✓ Loaded faction: {faction_name}")
                     for school in faction_data["magic_schools"]:
                         spells.extend(magic_schools.get(school, []))
                     if spells:
                         faction_data["spells"] = spells
-                        
-                master_data[faction_name] = faction_data
-            except Exception as e:
+                logger.error(f"Error loading {filename}: {e}", exc_info=True)
+                
+    logger.info(f"Master Data loaded successfully: {len(master_data)} factions.")
+    if master_data:
+        logger.info(f"Factions available: {list(master_data.keys())}
                 print(f"Error loading {filename}: {e}")
                 
     print(f"Master Data loaded successfully: {len(master_data)} factions.")
 
-@app.route('/')
+@appif not master_data:
+        logger.warning("WARNING: master_data is empty when /api/factions was called")
+        return jsonify([])
+    factions_list = list(master_data.keys())
+    logger.debug(f"Returning {len(factions_list)} factions: {factions_list}")
+    return jsonify(factions_list
 def index():
     return send_from_directory(app.static_folder, 'index.html')
 
@@ -138,6 +159,18 @@ def calculate():
                     "agg": agg_val,
                     "cost": round(points, 3),
                     "dice": round(unit_dice, 2),
+@app.route('/api/debug')
+def debug():
+    """Debug endpoint to check server state"""
+    return jsonify({
+        "basedir": basedir,
+        "master_data_keys": list(master_data.keys()) if master_data else [],
+        "master_data_count": len(master_data) if master_data else 0,
+        "data_dir_exists": os.path.exists(os.path.join(basedir, 'data')),
+        "factions_dir_exists": os.path.exists(os.path.join(basedir, 'data', 'factions')),
+        "common_json_exists": os.path.exists(os.path.join(basedir, 'data', 'common.json'))
+    })
+
                     "rules": stat.get('rules', '')
                 }
             
