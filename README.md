@@ -47,7 +47,7 @@ Nada más entrar, una ventanilla inmersiva te pedirá seleccionar tu Faccion Pri
 ### 2. Administrar Unidades
 Por diseño reglamentario de *SAGA*, serás forzado a incluir a tu Warlord (*Señor*), que aparecerá inmediatamente marcado con la corona **👑**. Usa siempre el botón grande flotante **+ Añadir Unidad** para seguir configurando al resto de tu ejército.
 
-![Señor de la Guerra](docs/warlord.png)
+![Señor de la Guerra](docs/warlord.jpg)
 
 ### 3. Configuraciones, Equipamiento y Magia
 *   Por cada nueva tarjeta de unidad, usa los menús desplegables para fijar su tipo (Guerreros, Levas, Monstruos...) y las opciones o equipamiento particular que desees añadirle (Montura, Arco...).
@@ -55,7 +55,7 @@ Por diseño reglamentario de *SAGA*, serás forzado a incluir a tu Warlord (*Se�
 *   Las máquinas, legendarias (⭐) y mercenarios famosos (💎) verán remarcada su excepcionalidad visualmente, y harán saltar alertas automáticas si agotas su cupo único máximo o te excedes invirtiendo más de un 50% de tus puntos en mercenarios.
 *   Si una unidad tiene acceso a la regla *Magia*, el UI inyectará un selector automático (✨) para escoger tres hechizos. Las escuelas disponibles cambian para cada ejército de forma automatizada por el backend y cada hechizo te recordará visualmente ️(ej: ☀️, 💀, ⌛) a cual pertenece.
 
-![Hechicero](docs/hechicero.png)
+![Hechicero](docs/hechicero.jpg)
 
 ### 4. Seguimiento y Exportación Final
 Fíjate constantemente en el cuadro **Panel KPI** central e inferior para calibrar si vas superando el tamaño de banda o los dados deseados (como *8 puntos totales* o *6 dados saga generados*). Cuando estés listo, puedes presionar el icono 📋 para sacar un volcado en crudo de tus unidades, o el icono 🖨️ (PDF) para generar e imprimir automáticamente la lista en tu impresora.
