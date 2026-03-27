@@ -30,7 +30,7 @@ def load_factions():
     global master_data
     master_data = {}
     
-    logger.info(f"Starting load_excel_engine()")
+    logger.info(f"Starting load_factions()")
     logger.info(f"basedir = {basedir}")
     
     # Try multiple possible locations for data files
