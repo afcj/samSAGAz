@@ -23,9 +23,6 @@ FACTION_NAME_MAPPING = {
     'senores_de_la_naturaleza': 'Señores de la Naturaleza',
 }
 
-# Reverse mapping from display name to filename
-FACTION_FILENAME_MAPPING = {v: k for k, v in FACTION_NAME_MAPPING.items()}
-
 # Global variable to store current mapping
 master_data = {}
 
@@ -34,8 +31,6 @@ def load_excel_engine():
     master_data = {}
     
     logger.info(f"Starting load_excel_engine()")
-    logger.info(f"Current working directory: {os.getcwd()}")
-    logger.info(f"__file__ path: {__file__}")
     logger.info(f"basedir = {basedir}")
     
     # Try multiple possible locations for data files
@@ -48,20 +43,20 @@ def load_excel_engine():
     
     data_dir = None
     for possible_dir in possible_data_dirs:
-        logger.info(f"Checking for data directory at: {possible_dir}")
+        logger.info(f"Checking data dir: {possible_dir}")
         if os.path.exists(possible_dir):
             data_dir = possible_dir
             logger.info(f"✓ Found data directory at: {data_dir}")
             break
     
     if not data_dir:
-        logger.error("ERROR: Could not find data directory in any of the expected locations")
+        logger.error("ERROR: Could not find data directory")
         return
     
     common_path = os.path.join(data_dir, 'common.json')
     logger.info(f"Looking for common.json at: {common_path}")
     if not os.path.exists(common_path):
-        logger.error(f"ERROR: data/common.json not found at {common_path}")
+        logger.error(f"ERROR: common.json not found at {common_path}")
         return
     
     logger.info(f"✓ Found common.json")
@@ -75,7 +70,7 @@ def load_excel_engine():
     factions_dir = os.path.join(data_dir, 'factions')
     logger.info(f"Looking for factions directory at: {factions_dir}")
     if not os.path.exists(factions_dir):
-        logger.error(f"ERROR: data/factions directory not found at {factions_dir}")
+        logger.error(f"ERROR: factions directory not found at {factions_dir}")
         return
     
     logger.info(f"✓ Found factions directory")
@@ -109,9 +104,9 @@ def load_excel_engine():
                     spells.extend(magic_schools.get(school, []))
                 if spells:
                     faction_data["spells"] = spells
-                    display_name] = faction_data
-            logger.info(f"✓ Loaded faction: {display_name} (from {filename})
-            logger.info(f"✓ Loaded faction: {faction_name}")
+                    
+            master_data[display_name] = faction_data
+            logger.info(f"✓ Loaded faction: {display_name} (from {filename})")
         except Exception as e:
             logger.error(f"Error loading {filename}: {e}", exc_info=True)
                 
@@ -221,17 +216,12 @@ def debug():
             break
     
     return jsonify({
-        "current_working_directory": os.getcwd(),
-        "__file__": __file__,
         "basedir": basedir,
-        "possible_data_dirs": possible_data_dirs,
+        "cwd": os.getcwd(),
         "data_dir_found": data_dir,
         "master_data_keys": list(master_data.keys()) if master_data else [],
         "master_data_count": len(master_data) if master_data else 0,
-        "data_dir_exists": os.path.exists(os.path.join(basedir, 'data')) if data_dir else False,
-        "factions_dir_exists": os.path.exists(os.path.join(data_dir, 'factions')) if data_dir else False,
-        "common_json_exists": os.path.exists(os.path.join(data_dir, 'common.json')) if data_dir else False,
-        "all_files_in_cwd": os.listdir(os.getcwd()) if os.path.exists(os.getcwd()) else []
+        "faction_name_mapping": FACTION_NAME_MAPPING
     })
 
 if __name__ == '__main__':
