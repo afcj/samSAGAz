@@ -118,6 +118,13 @@ def load_factions():
 def index():
     return send_from_directory(app.static_folder, 'index.html')
 
+@app.route('/favicon.ico')
+def favicon():
+    """Serve a minimal favicon to avoid 404 errors"""
+    # Smallest valid PNG: 1x1 transparent pixel
+    favicon_data = b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR\x00\x00\x00\x01\x00\x00\x00\x01\x08\x06\x00\x00\x00\x1f\x15\xc4\x89\x00\x00\x00\nIDATx\x9cc\x00\x01\x00\x00\x05\x00\x01\r\n-\xb4\x00\x00\x00\x00IEND\xaeB`\x82'
+    return favicon_data, 200, {'Content-Type': 'image/x-icon', 'Cache-Control': 'public, max-age=86400'}
+
 @app.route('/api/factions')
 def get_factions():
     if not master_data:
