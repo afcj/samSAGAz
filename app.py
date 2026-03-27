@@ -224,6 +224,8 @@ def debug():
         "faction_name_mapping": FACTION_NAME_MAPPING
     })
 
+# Load factions on module import (needed for gunicorn)
+load_factions()
+
 if __name__ == '__main__':
-    load_factions()
     app.run(host='0.0.0.0', port=int(os.environ.get('PORT', 5000)))
