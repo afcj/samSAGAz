@@ -26,7 +26,7 @@ FACTION_NAME_MAPPING = {
 # Global variable to store current mapping
 master_data = {}
 
-def load_excel_engine():
+def load_factions():
     global master_data
     master_data = {}
     
@@ -225,5 +225,5 @@ def debug():
     })
 
 if __name__ == '__main__':
-    load_excel_engine()
+    load_factions()
     app.run(host='0.0.0.0', port=int(os.environ.get('PORT', 5000)))
