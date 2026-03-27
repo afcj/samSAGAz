@@ -2,6 +2,8 @@
 
 **SamSAGAz Army Builder** es una aplicación web interactiva diseñada para la creación, validación y exportación de listas de ejército (Bandas) para el wargame de miniaturas *SAGA: Edad de la Magia*. Permite a los jugadores configurar rápida y visualmente sus ejércitos respetando de forma estricta todas las reglas, opciones de equipo, restricciones de facción, unidades legendarias, mercenarios y el sistema de magia del juego, calculando dinámicamente los puntos totales, los dados SAGA generados y la reserva mágica de la banda.
 
+La aplicación está disponible online en https://samsagaz-army-builder-edad-de-la-magia.onrender.com/
+
 Esta aplicación se ha desarrollado casi exclusivamente aplicando Vibe Coding con Antigravity y usando los modelos gratuitos que integra la herramienta. No es una aplicación profesional, sino un proyecto personal de aprendizaje, que se pone a disposición de la comunidad de forma gratuita y no guarda ninguna relación con Studio Tomahawk, creador del juego, ni con Designs & Edits o Miniaturama Publishing, sus editoras en castellano.
 
 ---
