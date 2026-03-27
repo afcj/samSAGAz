@@ -13,6 +13,19 @@ import logging
 logging.basicConfig(level=logging.DEBUG)
 logger = logging.getLogger(__name__)
 
+# Mapping from filename to display name
+FACTION_NAME_MAPPING = {
+    'grandes_reinos': 'Grandes Reinos',
+    'la_horda': 'La Horda',
+    'legiones_no_muertas': 'Legiones No Muertas',
+    'otros_mundos': 'Otros Mundos',
+    'pueblos_subterraneos': 'Pueblos Subterráneos',
+    'senores_de_la_naturaleza': 'Señores de la Naturaleza',
+}
+
+# Reverse mapping from display name to filename
+FACTION_FILENAME_MAPPING = {v: k for k, v in FACTION_NAME_MAPPING.items()}
+
 # Global variable to store current mapping
 master_data = {}
 
@@ -70,7 +83,8 @@ def load_excel_engine():
     logger.info(f"Found {len(faction_files)} faction JSON files: {faction_files}")
         
     for filename in faction_files:
-        faction_name = filename[:-5]
+        faction_name = filename[:-5]  # Remove .json
+        display_name = FACTION_NAME_MAPPING.get(faction_name, faction_name)
         filepath = os.path.join(factions_dir, filename)
         try:
             with open(filepath, 'r', encoding='utf-8') as f:
@@ -95,8 +109,8 @@ def load_excel_engine():
                     spells.extend(magic_schools.get(school, []))
                 if spells:
                     faction_data["spells"] = spells
-                    
-            master_data[faction_name] = faction_data
+                    display_name] = faction_data
+            logger.info(f"✓ Loaded faction: {display_name} (from {filename})
             logger.info(f"✓ Loaded faction: {faction_name}")
         except Exception as e:
             logger.error(f"Error loading {filename}: {e}", exc_info=True)
